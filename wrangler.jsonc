@@ -10,5 +10,12 @@
   },
   "compatibility_flags": [
     "nodejs_compat"
+  ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "aaa_001",
+      "database_id": "aa185943-d29c-4100-b521-3ffd9348a7fd"
+    }
   ]
 }
